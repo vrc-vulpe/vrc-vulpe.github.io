@@ -1,10 +1,13 @@
 ---
 layout: post
-title: You're up and running!
+title: Patch Note - VRCPM 0.2.0-beta
 ---
+What is VRCPM? Check out the [GitHub repository](https://github.com/vrc-vulpe/vrcpm-public)
 
-Next you can update your site name, avatar and other options using the _config.yml file in the root of your repository (shown below).
+## Now checking for new updates
 
-![_config.yml]({{ site.baseurl }}/images/config.png)
+## Isolating in-game settings is now easier to understand : 
+1. There is no longer any mention of "Windows profiles" 
+2. Isolating option is checked by default when creating a profile.
 
-The easiest way to make your first post is to edit this one. Go into /_posts/ and update the Hello World markdown file. For more instructions head over to the [Jekyll Now repository](https://github.com/barryclark/jekyll-now) on GitHub.
+## Now using semantic versioning in gh tags
