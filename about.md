@@ -4,12 +4,12 @@ title: About
 permalink: /about/
 ---
 
-Some information about you!
+A big orange cat that speaks French on VRChat
 
 ### More Information
 
-A place to include any other types of information that you'd like to include about yourself.
+I started this GitHub account primarily to develop my VRCPM tool : 
 
-### Contact me
+***A VRChat Profile Manager for launching multiple instances of VRC on your PC while keeping in-game settings for each profile.*** 
 
-[email@domain.com](mailto:email@domain.com)
+**Other tools could be developed in the future!**
